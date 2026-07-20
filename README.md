@@ -31,7 +31,7 @@ The insights are derived from a dataset containing a representative sample (equa
 
 ### Answer from Q2: Extracting Insights & Storytelling
 **Brief Description:** Translated the EDA into a strategic presentation deck designed for stakeholders. The narrative focuses on the "Mobile Web Illusion" and redefines user engagement by proving that volume does not equal attention. It outlines how Smart TVs command the longest viewing sessions and offers strategic next steps for monetization.
-* **[View the Presentation Deck (PDF) Here](./Q2_InsightAndStorytelling)** or you also can **[View the Presentation Deck (PPT Ready Presentation View) Here](https://docs.google.com/presentation/d/161p5XJ_LIZJ5Cy6QGfxAC_kovtBHue0EaKiV9ZPJqSY/present)**
+* **[View the Presentation Deck (PDF) Here](./Q2_InsightAndStorytelling.pdf)** or you also can **[View the Presentation Deck (PPT Ready Presentation View) Here](https://docs.google.com/presentation/d/161p5XJ_LIZJ5Cy6QGfxAC_kovtBHue0EaKiV9ZPJqSY/present)**
 
 ### Answer from Q3: Tools & Advantages
 **3.a. Tools Used for Dataset:**
